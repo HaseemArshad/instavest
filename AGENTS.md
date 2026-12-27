@@ -8,7 +8,7 @@
 
 ## Token, time and tool efficiency
 - Treat context, model usage and user review time as limited. **Read only the files necessary for the current task**: this AGENTS.md, current milestone, relevant PROGRESS.md section and relevant master-spec sections; use targeted search before opening long files. Read the full master spec when entering a new phase or resolving architectural decisions, not repeatedly after every trivial edit.
-- First inspect existing code and tests; reuse patterns. Make a short implementation plan, then work incrementally. Avoid repeating explanations, dumping huge file contents, exploring unrelated folders or re-running unchanged expensive checks.
+- First inspect existing code and tests; reuse patterns. Make a short implementation plan, then work incrementally. Avoid repeating explanations, dumping huge file contents, exploring unrelated folders or re-running unchanged expensive checks. Whenever working on a deliverable or task section use a new branch. Then make PRs and merge them into the /main branch. Right now we will just use feature branches and /main.
 - Prefer focused file edits and focused tests during iteration; run the appropriate broader regression suite once before considering a milestone complete. Do not skip necessary tests to save tokens.
 - No speculative tasks, gratuitous dependency upgrades, excessive comments, redundant documentation or giant rewrites. Ask clarifying questions only for consequential ambiguity; otherwise state a reasonable assumption and proceed.
 - Responses to the owner: **brief summary, changed files, tests actually run and results, remaining risks, next small action**. Do not paste full files or verbose reasoning unless requested.
